@@ -18,6 +18,7 @@
 - <img src="https://img.shields.io/badge/DSA-22D3EE?style=flat&logo=codeforces&logoColor=black" /> Successfully completed comprehensive DSA training in Java, mastering core algorithmic patterns, optimization techniques, and competitive programming frameworks.
 - <img src="https://img.shields.io/badge/AI_/_ML-10B981?style=flat&logo=tensorflow&logoColor=white" /> Deepening my expertise in AI/ML workflows, data preprocessing, and predictive modeling to integrate intelligent capabilities into modern software solutions.
 - <img src="https://img.shields.io/badge/Full_Stack-A78BFA?style=flat&logo=react&logoColor=white" /> Actively developing modern web applications utilizing the **MERN Stack** (MongoDB, Express.js, React, Node.js) to build robust, scalable, and responsive full-stack architectures.
+- <img src="https://img.shields.io/badge/3D_Design-E27D60?style=flat&logo=blender&logoColor=white" /> Expanding my creative and technical capabilities with **Blender** for 3D modeling, rendering, and job-specific visual design workflows.
 - <img src="https://img.shields.io/badge/Education-F59E0B?style=flat&logo=google-scholar&logoColor=white" /> Pursuing a Bachelor of Technology in Computer Science and Engineering.
 - <img src="https://img.shields.io/badge/Contact-EF4444?style=flat&logo=gmail&logoColor=white" /> aniketpal863@gmail.com
 
@@ -40,11 +41,11 @@
   </tr>
   <tr>
     <td align="center"><b><font color="#A78BFA">🤖 Specializations</font></b></td>
-    <td align="center"><font color="#10B981"><b>DSA &bull; Artificial Intelligence &bull; Machine Learning</b></font></td>
+    <td align="center"><font color="#10B981"><b>DSA &bull; AI &bull; Machine Learning &bull; 3D Modeling</b></font></td>
   </tr>
   <tr>
     <td align="center"><b><font color="#A78BFA">⚙️ Tools & Platforms</font></b></td>
-    <td align="center"><font color="#10B981"><b>Git &bull; GitHub &bull; VS Code</b></font></td>
+    <td align="center"><font color="#10B981"><b>Git &bull; GitHub &bull; VS Code &bull; Blender</b></font></td>
   </tr>
 </table>
 
@@ -52,7 +53,7 @@
 
 <h3 align="center">💻 Languages & Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,js,mongodb,express,react,nodejs,html,css,mysql,git,github,vscode" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,mongodb,express,react,nodejs,html,css,mysql,git,github,vscode,blender" alt="My Skills" />
 </p>
 
 <br />
