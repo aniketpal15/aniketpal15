@@ -4,7 +4,7 @@
 </h1>
 <p align="left">
   <a href="https://github.com/aniketpal15">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=500&duration=1500&color=22D3EE&center=false&vCenter=true&width=600&lines=DSA+Problem+Solver;AI+%26+ML+Developer;Full+Stack+Developer;3D+Artist+%26+Blender;Lifelong+Learner..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=500&duration=1500&color=22D3EE&center=false&vCenter=true&width=600&lines=DSA+Problem+Solver;AI+%26+ML+Developer;Full+Stack+Developer;Lifelong+Learner..." alt="Typing SVG" />
   </a>
 </p>
 
