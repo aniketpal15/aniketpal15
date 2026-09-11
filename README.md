@@ -14,6 +14,12 @@
 
 <br/>
 
+<p align="left">
+  <a href="https://github.com/aniketpal15/aniketpal15/blob/main/Aniket_Pal_CV.html">
+    <img src="https://img.shields.io/badge/📄%20View%20My%20Resume-22D3EE?style=for-the-badge&logo=read-the-docs&logoColor=black" alt="Resume" />
+  </a>
+</p>
+
 ### 👨‍💻 Professional Profile
 - <img src="https://img.shields.io/badge/DSA-22D3EE?style=flat&logo=codeforces&logoColor=black" /> Successfully completed comprehensive DSA training in Java, mastering core algorithmic patterns, optimization techniques, and competitive programming frameworks.
 - <img src="https://img.shields.io/badge/AI_/_ML-10B981?style=flat&logo=tensorflow&logoColor=white" /> Deepening my expertise in AI/ML workflows, data preprocessing, and predictive modeling to integrate intelligent capabilities into modern software solutions.
