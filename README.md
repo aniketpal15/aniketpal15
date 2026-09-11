@@ -15,7 +15,7 @@
 <br/>
 
 <p align="left">
-  <a href="https://github.com/aniketpal15/aniketpal15/blob/main/Aniket_Pal_CV.html">
+  <a href="https://htmlpreview.github.io/?https://github.com/aniketpal15/aniketpal15/blob/main/Aniket_Pal_CV.html" target="_blank">
     <img src="https://img.shields.io/badge/📄%20View%20My%20Resume-22D3EE?style=for-the-badge&logo=read-the-docs&logoColor=black" alt="Resume" />
   </a>
 </p>
