@@ -192,6 +192,25 @@
             gap: 14px;
         }
 
+        .download-resume {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            z-index: 10;
+            border: 0;
+            border-radius: 6px;
+            padding: 9px 13px;
+            background: #0d2d6e;
+            color: #ffffff;
+            font: 600 8pt "Segoe UI", Arial, Helvetica, sans-serif;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(13, 45, 110, 0.22);
+        }
+
+        .download-resume:hover {
+            background: #174a9c;
+        }
+
         /* ── PRINT ── */
         @media print {
             body {
@@ -224,10 +243,18 @@
                 break-inside: avoid;
                 page-break-inside: avoid;
             }
+
+            .download-resume {
+                display: none;
+            }
         }
     </style>
 </head>
 <body>
+
+    <button class="download-resume" type="button" onclick="window.print()" aria-label="Download resume as PDF">
+        Download Resume (PDF)
+    </button>
 
     <!-- HEADER -->
     <header class="cv-header">
