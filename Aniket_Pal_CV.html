@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,7 @@
     <style>
         @page {
             size: A4;
-            margin: 6.5mm 9mm;
+            margin: 5.5mm 8.5mm;
         }
 
         * {
@@ -18,8 +19,8 @@
 
         body {
             font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-            font-size: 7.95pt;
-            line-height: 1.24;
+            font-size: 7.65pt;
+            line-height: 1.2;
             color: #111827;
             max-width: 794px;
             margin: 0 auto;
@@ -40,31 +41,31 @@
         .cv-header {
             text-align: center;
             border-bottom: 2px solid #0d2d6e;
-            padding-bottom: 6px;
-            margin-bottom: 6px;
+            padding-bottom: 5px;
+            margin-bottom: 5px;
         }
 
         h1.cv-name {
-            font-size: 17.5pt;
+            font-size: 17pt;
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 1.8px;
             color: #0d2d6e;
-            line-height: 1.08;
+            line-height: 1.06;
         }
 
         .cv-role {
-            font-size: 8.8pt;
+            font-size: 8.6pt;
             font-weight: 600;
             color: #334155;
             margin-top: 2px;
         }
 
         .contact {
-            font-size: 7.7pt;
+            font-size: 7.5pt;
             color: #374151;
-            margin-top: 3px;
-            line-height: 1.38;
+            margin-top: 2.5px;
+            line-height: 1.34;
         }
 
         .contact a {
@@ -79,11 +80,11 @@
 
         /* ── SECTIONS ── */
         .section {
-            margin-top: 6px;
+            margin-top: 5px;
         }
 
         h2.section-heading {
-            font-size: 8.3pt;
+            font-size: 8.1pt;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.9px;
@@ -94,14 +95,14 @@
         }
 
         p.cv-summary {
-            font-size: 7.9pt;
+            font-size: 7.65pt;
             color: #1f2937;
-            line-height: 1.28;
+            line-height: 1.24;
         }
 
         /* ── ENTRIES ── */
         .entry {
-            margin-bottom: 3.8px;
+            margin-bottom: 3px;
         }
 
         .entry:last-child {
@@ -117,18 +118,18 @@
 
         .entry-title {
             font-weight: 700;
-            font-size: 8.15pt;
+            font-size: 7.9pt;
             color: #0f172a;
         }
 
         .entry-sub {
             font-weight: 400;
             color: #374151;
-            font-size: 7.65pt;
+            font-size: 7.4pt;
         }
 
         .entry-date {
-            font-size: 7.5pt;
+            font-size: 7.2pt;
             font-weight: 600;
             color: #475569;
             white-space: nowrap;
@@ -138,7 +139,7 @@
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            font-size: 7.45pt;
+            font-size: 7.2pt;
             color: #475569;
             margin-top: 0.5px;
         }
@@ -160,29 +161,45 @@
         }
 
         ul.cv-list li {
-            font-size: 7.8pt;
+            font-size: 7.5pt;
             color: #1f2937;
-            margin-bottom: 1px;
-            line-height: 1.24;
+            margin-bottom: 0.8px;
+            line-height: 1.2;
         }
 
-        /* ── SKILLS ── */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: 128px 1fr;
-            row-gap: 1.5px;
-            column-gap: 6px;
-            font-size: 7.75pt;
-            line-height: 1.24;
+        /* ── GROUPED SKILLS (SINGLE-COLUMN ATS-SAFE) ── */
+        .skill-group {
+            margin-bottom: 2.5px;
         }
 
-        .skill-label {
+        .skill-group:last-child {
+            margin-bottom: 0;
+        }
+
+        h3.skill-group-title {
+            font-size: 7.1pt;
             font-weight: 700;
-            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 0.45px;
+            color: #0d2d6e;
+            margin-bottom: 0.5px;
         }
 
-        .skill-val {
+        ul.skill-list {
+            list-style: none;
+            padding-left: 8px;
+            border-left: 1.5px solid #cbd5e1;
+        }
+
+        ul.skill-list li {
+            font-size: 7.45pt;
+            line-height: 1.19;
             color: #1f2937;
+            margin-bottom: 0.4px;
+        }
+
+        ul.skill-list li strong {
+            color: #0f172a;
         }
 
         /* ── BOTTOM TWO-COLUMN ── */
@@ -226,7 +243,8 @@
             }
 
             h1.cv-name,
-            h2.section-heading {
+            h2.section-heading,
+            h3.skill-group-title {
                 color: #000000;
             }
 
@@ -234,12 +252,17 @@
                 border-bottom-color: #000000;
             }
 
+            ul.skill-list {
+                border-left-color: #9ca3af;
+            }
+
             a {
                 color: #0d2d6e;
                 text-decoration: none;
             }
 
-            .entry {
+            .entry,
+            .skill-group {
                 break-inside: avoid;
                 page-break-inside: avoid;
             }
@@ -250,6 +273,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <button class="download-resume" type="button" onclick="window.print()" aria-label="Download resume as PDF">
@@ -259,7 +283,7 @@
     <!-- HEADER -->
     <header class="cv-header">
         <h1 class="cv-name">Aniket Pal</h1>
-        <div class="cv-role">Full-Stack Developer &bull; AI/ML Builder &bull; Software Engineer (SDE)</div>
+        <div class="cv-role">Full-Stack Developer • AI/ML Builder • Software Engineer (SDE)</div>
         <div class="contact">
             Kolkata, India
             <span class="divider">|</span>
@@ -281,7 +305,11 @@
     <section class="section">
         <h2 class="section-heading">Summary</h2>
         <p class="cv-summary">
-            B.Tech CSE (Networks) undergraduate at UEM Kolkata (CGPA 8.28/10.0) seeking SWE, Full-Stack, or AI/ML internship roles. Proven track record shipping multi-tenant compliance SaaS (<strong>UBOTRAX</strong>), explainable oncology ML systems (<strong>XGBoost + SHAP</strong>), MERN e-commerce platforms, desktop tooling, and GPU-accelerated 3D web apps using Next.js 15, React 19, TypeScript, Python, and Java. Solved <strong>134+ LeetCode problems</strong>.
+            Second-year B.Tech CSE (Networks) undergraduate at UEM Kolkata (CGPA 8.28/10.0; Expected Graduation: 2029)
+            seeking SWE, Full-Stack, or AI/ML internship roles. Proven track record shipping multi-tenant compliance
+            SaaS (<strong>UBOTRAX</strong>), explainable oncology ML systems (<strong>XGBoost + SHAP</strong>), MERN
+            e-commerce platforms, desktop tooling, and GPU-accelerated 3D web apps using Next.js 15, React 19,
+            TypeScript, Python, and Java. Solved <strong>134+ LeetCode problems</strong>.
         </p>
     </section>
 
@@ -290,15 +318,16 @@
         <h2 class="section-heading">Education</h2>
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Bachelor of Technology in Computer Science &amp; Engineering (Networks)</span>
-                <span class="entry-date">Expected Graduation: 2029</span>
+                <span class="entry-title">Bachelor of Technology in Computer Science & Engineering (Networks)</span>
+                <span class="entry-date">2025 – Present (Expected Graduation: 2029)</span>
             </div>
             <div class="entry-meta">
                 <span class="entry-tech">University of Engineering and Management (UEM), Kolkata, India</span>
-                <span><strong>CGPA: 8.28 / 10.0</strong> (Sem 1: 8.61 &bull; Sem 2: 7.95)</span>
+                <span><strong>CGPA: 8.28 / 10.0</strong> (Sem 1: 8.61 • Sem 2: 7.95 • Sem 3 Completed)</span>
             </div>
             <ul class="cv-list">
-                <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, OOP (Java), DBMS &amp; SQL, Computer Networks, Artificial Intelligence, Web Development</li>
+                <li><strong>Relevant Coursework:</strong> Data Structures & Algorithms, OOP (Java), DBMS & SQL, Computer
+                    Networks, Artificial Intelligence, Web Development</li>
             </ul>
         </div>
     </section>
@@ -306,72 +335,106 @@
     <!-- TECHNICAL SKILLS -->
     <section class="section">
         <h2 class="section-heading">Technical Skills</h2>
-        <div class="skills-grid">
-            <span class="skill-label">Programming Languages:</span>
-            <span class="skill-val">Java, Python, TypeScript, JavaScript (ES6+), C, C++, C#, SQL, PHP</span>
 
-            <span class="skill-label">Frontend &amp; UI:</span>
-            <span class="skill-val">HTML5, CSS3/SCSS, React 19, Next.js 15 (App Router), Vite, Tailwind CSS, Three.js, React Three Fiber, GSAP, Framer Motion, Lenis</span>
+        <div class="skill-group">
+            <h3 class="skill-group-title">Core Languages & CS Fundamentals</h3>
+            <ul class="skill-list">
+                <li><strong>Primary Languages:</strong> Java, Python, TypeScript, JavaScript (ES6+), SQL</li>
+                <li><strong>Additional Languages:</strong> C, C++, C#, PHP, HTML5, CSS3, SCSS, GLSL  •  <strong>Core
+                        CS:</strong> Data Structures & Algorithms (DSA), OOP, System Design</li>
+            </ul>
+        </div>
 
-            <span class="skill-label">Backend &amp; APIs:</span>
-            <span class="skill-val">Node.js, Express.js, FastAPI, REST APIs, JWT, RBAC, MFA, Zod, Nodemailer</span>
+        <div class="skill-group">
+            <h3 class="skill-group-title">Full-Stack Web Development</h3>
+            <ul class="skill-list">
+                <li><strong>Frontend:</strong> Next.js 15 (App Router), React 19, Vite, Tailwind CSS</li>
+                <li><strong>Backend & APIs:</strong> Node.js, Express.js, FastAPI, REST APIs, JWT, RBAC, MFA, Zod,
+                    Nodemailer</li>
+            </ul>
+        </div>
 
-            <span class="skill-label">Databases:</span>
-            <span class="skill-val">PostgreSQL, MongoDB Atlas, Mongoose, Neo4j, MySQL, Supabase</span>
+        <div class="skill-group">
+            <h3 class="skill-group-title">Databases</h3>
+            <ul class="skill-list">
+                <li>PostgreSQL, MongoDB Atlas, Mongoose, MySQL, Neo4j, Supabase</li>
+            </ul>
+        </div>
 
-            <span class="skill-label">AI / ML &amp; Data:</span>
-            <span class="skill-val">XGBoost, SHAP (XAI), Scikit-Learn (SelectKBest), NumPy, Pandas, Streamlit, Jupyter, NLP/TF-IDF, OCR Pipelines</span>
+        <div class="skill-group">
+            <h3 class="skill-group-title">AI / ML & Data Science</h3>
+            <ul class="skill-list">
+                <li>XGBoost, SHAP (XAI), Scikit-Learn, Pandas, NumPy, NLP, TF-IDF, OCR Pipelines, Streamlit, Jupyter
+                </li>
+            </ul>
+        </div>
 
-            <span class="skill-label">Cloud &amp; DevOps:</span>
-            <span class="skill-val">Docker Compose, Git, GitHub, Vercel, Cloudflare Pages, Postman, PowerShell</span>
-
-            <span class="skill-label">Core CS &amp; Tools:</span>
-            <span class="skill-val">Data Structures &amp; Algorithms, OOP, System Design, Computer Networks, Electron, Blender, GLSL, VS Code</span>
+        <div class="skill-group">
+            <h3 class="skill-group-title">Cloud, DevOps & Specialized Tools</h3>
+            <ul class="skill-list">
+                <li><strong>Cloud & DevOps:</strong> Docker Compose, Git, GitHub, Vercel, Render, Cloudflare Pages,
+                    Postman, PowerShell, VS Code</li>
+                <li><strong>3D, Motion & Desktop:</strong> Three.js, React Three Fiber, GSAP, Framer Motion, Lenis,
+                    Electron, Blender</li>
+            </ul>
         </div>
     </section>
 
     <!-- EXPERIENCE & LEADERSHIP -->
     <section class="section">
-        <h2 class="section-heading">Experience &amp; Leadership</h2>
+        <h2 class="section-heading">Experience & Leadership</h2>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Software Development Intern <span class="entry-sub">&mdash; UBO B2B Compliance SaaS MVP</span></span>
-                <span class="entry-date">Ongoing</span>
+                <span class="entry-title">Software Development Intern <span class="entry-sub">— UBOTRAX (UBO B2B
+                        Compliance SaaS MVP)</span></span>
+                <span class="entry-date">Dec 2026 – Present (Ongoing)</span>
             </div>
             <ul class="cv-list">
-                <li>Architected a multi-tenant SQL &amp; PostgreSQL beneficial-ownership registry integrating GLEIF, SEC EDGAR, and OFAC sanctions datasets.</li>
-                <li>Deployed full-stack compliance workflows with strict tenant isolation across Supabase, Vercel, and Render.</li>
+                <li>Architected a multi-tenant SQL & PostgreSQL beneficial-ownership registry integrating GLEIF, SEC
+                    EDGAR, and OFAC sanctions datasets.</li>
+                <li>Deployed full-stack compliance workflows with strict tenant isolation across Supabase, Vercel, and
+                    Render.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Java Programming Intern <span class="entry-sub">&mdash; CodeAlpha (Remote) &bull; Certificate + Letter of Recommendation (LOR)</span></span>
-                <span class="entry-date">Completed</span>
+                <span class="entry-title">Java Programming Intern <span class="entry-sub">— CodeAlpha (Remote) •
+                        Certificate + Letter of Recommendation (LOR)</span></span>
+                <span class="entry-date">Sep 2026 – Oct 2026 (Completed)</span>
             </div>
             <ul class="cv-list">
-                <li>Delivered 3 dual-interface (Swing GUI + CLI) Java OOP applications: <a href="https://github.com/aniketpal15/CodeAlpha_AIChatbot">AI Chatbot</a> (TF-IDF NLP &amp; intent classification), <a href="https://github.com/aniketpal15/CodeAlpha_StockTradingPlatform">Stock Trading Platform</a> (real-time P&amp;L simulation &amp; CSV/binary persistence), and <a href="https://github.com/aniketpal15/CodeAlpha_StudentGradeTracker">Student Grade Tracker</a>.</li>
+                <li>Delivered 3 dual-interface (Swing GUI + CLI) Java OOP applications: <a
+                        href="https://github.com/aniketpal15/CodeAlpha_AIChatbot">AI Chatbot</a> (TF-IDF NLP & intent
+                    classification), <a href="https://github.com/aniketpal15/CodeAlpha_StockTradingPlatform">Stock
+                        Trading Platform</a> (real-time P&L simulation & CSV/binary persistence), and <a
+                        href="https://github.com/aniketpal15/CodeAlpha_StudentGradeTracker">Student Grade Tracker</a>.
+                </li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Hackathon Team Lead &amp; Event Organizer <span class="entry-sub">&mdash; UEM Kolkata</span></span>
-                <span class="entry-date">Leadership Experience</span>
+                <span class="entry-title">Hackathon Team Lead & Event Organizer <span class="entry-sub">— UEM
+                        Kolkata</span></span>
+                <span class="entry-date">2025 – Present (Ongoing)</span>
             </div>
             <ul class="cv-list">
-                <li>Led cross-functional MVP builds across DriveBlaze, Orion Web Dev Challenge, and Pivot Point; coordinated logistics and judging workflows for campus tech events and URECON Annual Technical Fest.</li>
+                <li>Led cross-functional MVP builds across DriveBlaze, Orion Web Dev Challenge, and Pivot Point;
+                    coordinated logistics and judging workflows for campus tech events and URECON Annual Technical Fest.
+                </li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">UI Designer <span class="entry-sub">&mdash; IEM/UEM Tech Club, Kolkata</span></span>
-                <span class="entry-date">Design Experience</span>
+                <span class="entry-title">UI Designer <span class="entry-sub">— IEM/UEM Tech Club, Kolkata</span></span>
+                <span class="entry-date">2025 – 2026 (Completed)</span>
             </div>
             <ul class="cv-list">
-                <li>Designed UI assets, posters, and consistent visual branding across workshops and social campaigns using Photoshop and Canva.</li>
+                <li>Designed UI assets, posters, and consistent visual branding across workshops and social campaigns
+                    using Photoshop and Canva.</li>
             </ul>
         </div>
     </section>
@@ -382,89 +445,114 @@
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">UBOTRAX (UBO) <span class="entry-sub">&mdash; Multi-Tenant Beneficial Ownership &amp; Compliance Engine</span></span>
-                <span class="entry-date">Ongoing</span>
+                <span class="entry-title">UBOTRAX (UBO) <span class="entry-sub">— Multi-Tenant Beneficial Ownership &
+                        Compliance Engine</span></span>
+                <span class="entry-date">Dec 2026 – Present (Ongoing)</span>
             </div>
             <div class="entry-meta">
-                <span class="entry-tech">Next.js, TypeScript, Tailwind CSS, FastAPI, Python, PostgreSQL, Neo4j, OCR, Docker Compose</span>
-                <span class="entry-links"><a href="https://www.ubotrax.cv/">Live</a> | <a href="https://github.com/aniketpal15/UBO">GitHub</a></span>
+                <span class="entry-tech">Next.js, TypeScript, Tailwind CSS, FastAPI, Python, PostgreSQL, Neo4j, OCR,
+                    Docker Compose</span>
+                <span class="entry-links"><a href="https://www.ubotrax.cv/">Live</a> | <a
+                        href="https://github.com/aniketpal15/UBO">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Engineered end-to-end corporate onboarding, multi-layer ownership resolution, risk screening, and due-diligence case management with audit-ready compliance dossiers and RBAC/MFA authentication.</li>
-                <li>Paired PostgreSQL relational records with a Neo4j graph explorer and OCR PDF extraction pipeline orchestrated via Docker Compose.</li>
+                <li>Engineered end-to-end corporate onboarding, multi-layer ownership resolution, risk screening, and
+                    due-diligence case management with audit-ready compliance dossiers and RBAC/MFA authentication.</li>
+                <li>Paired PostgreSQL relational records with a Neo4j graph explorer and OCR PDF extraction pipeline
+                    orchestrated via Docker Compose.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Oncology AI Engine <span class="entry-sub">&mdash; RNA-Seq Cancer Subtype Predictor</span></span>
-                <span class="entry-date">Completed</span>
+                <span class="entry-title">Oncology AI Engine <span class="entry-sub">— RNA-Seq Cancer Subtype
+                        Predictor</span></span>
+                <span class="entry-date">Nov 2026 (Completed)</span>
             </div>
             <div class="entry-meta">
-                <span class="entry-tech">Python, XGBoost, SHAP, Scikit-Learn (SelectKBest), Pandas, NumPy, Matplotlib, Streamlit</span>
-                <span class="entry-links"><a href="https://oncologyaieng.streamlit.app/">Live</a> | <a href="https://github.com/aniketpal15/RNA-Seq-Cancer-Subtype-Predictor">GitHub</a></span>
+                <span class="entry-tech">Python, XGBoost, SHAP, Scikit-Learn (SelectKBest), Pandas, NumPy, Matplotlib,
+                    Streamlit</span>
+                <span class="entry-links"><a href="https://oncologyaieng.streamlit.app/">Live</a> | <a
+                        href="https://github.com/aniketpal15/RNA-Seq-Cancer-Subtype-Predictor">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Built an explainable ML pipeline combining ANOVA SelectKBest feature selection and XGBoost to classify 5 TCGA cancer subtypes from high-dimensional RNA-Seq gene expression data.</li>
-                <li>Integrated SHAP TreeExplainer beeswarm plots for transparent per-sample biomarker attribution; packaged as a Streamlit web app, Windows <code>.exe</code>, and Android <code>.apk</code>.</li>
+                <li>Built an explainable ML pipeline combining ANOVA SelectKBest feature selection and XGBoost to
+                    classify 5 TCGA cancer subtypes from high-dimensional RNA-Seq gene expression data.</li>
+                <li>Integrated SHAP TreeExplainer beeswarm plots for transparent per-sample biomarker attribution;
+                    packaged as a Streamlit web app, Windows <code>.exe</code>, and Android <code>.apk</code>.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">NexaShop <span class="entry-sub">&mdash; Full-Stack E-Commerce Platform</span></span>
-                <span class="entry-date">Completed</span>
+                <span class="entry-title">NexaShop <span class="entry-sub">— Full-Stack E-Commerce
+                        Platform</span></span>
+                <span class="entry-date">Sep 2026 (Completed)</span>
             </div>
             <div class="entry-meta">
-                <span class="entry-tech">React 19, Vite, Node.js, Express.js, MongoDB Atlas, JWT, bcrypt, Three.js, Lenis</span>
+                <span class="entry-tech">React 19, Vite, Node.js, Express.js, MongoDB Atlas, JWT, bcrypt, Three.js,
+                    Lenis</span>
                 <span class="entry-links"><a href="https://github.com/aniketpal15/NexaShop">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Developed a full-stack SPA supporting product discovery, reviews, wishlist, multi-address checkout, order tracking, and dark/light theming with sub-1.5s load times on Vercel.</li>
-                <li>Implemented stateless JWT auth with bcrypt hashing and RBAC-protected admin inventory endpoints alongside interactive Three.js 3D product showcases.</li>
+                <li>Developed a full-stack SPA supporting product discovery, reviews, wishlist, multi-address checkout,
+                    order tracking, and dark/light theming with sub-1.5s load times on Vercel.</li>
+                <li>Implemented stateless JWT auth with bcrypt hashing and RBAC-protected admin inventory endpoints
+                    alongside interactive Three.js 3D product showcases.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">AP. &mdash; 3D Obsidian Developer Portfolio</span>
-                <span class="entry-date">Ongoing</span>
+                <span class="entry-title">AP. — 3D Obsidian Developer Portfolio</span>
+                <span class="entry-date">Dec 2026 – Present (Ongoing)</span>
             </div>
             <div class="entry-meta">
-                <span class="entry-tech">Next.js 15, React 19, TypeScript, SCSS, Three.js / R3F, GLSL Shaders, GSAP, Framer Motion, Lenis, Zod, Nodemailer</span>
-                <span class="entry-links"><a href="https://aniket-portfolio-beryl.vercel.app">Live</a> | <a href="https://github.com/aniketpal15/Aniket-Portfolio">GitHub</a></span>
+                <span class="entry-tech">Next.js 15, React 19, TypeScript, SCSS, Three.js / R3F, GLSL Shaders, GSAP,
+                    Framer Motion, Lenis, Zod, Nodemailer</span>
+                <span class="entry-links"><a href="https://aniket-portfolio-beryl.vercel.app">Live</a> | <a
+                        href="https://github.com/aniketpal15/Aniket-Portfolio">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Crafted a GPU-accelerated ultra-dark portfolio featuring an interactive dot-matrix canvas, physics-driven 3D lanyard ID card, 32-tool radial dial, and custom scroll choreography.</li>
-                <li>Built a validated <code>/api/contact</code> route handler using Zod schema validation and Nodemailer SMTP delivery deployed on Vercel.</li>
+                <li>Crafted a GPU-accelerated ultra-dark portfolio featuring an interactive dot-matrix canvas,
+                    physics-driven 3D lanyard ID card, 32-tool radial dial, and custom scroll choreography.</li>
+                <li>Built a validated <code>/api/contact</code> route handler using Zod schema validation and Nodemailer
+                    SMTP delivery deployed on Vercel.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Blue Mug Cafe <span class="entry-sub">&mdash; Commercial Brand Web Experience (Kolkata)</span></span>
-                <span class="entry-date">Completed</span>
+                <span class="entry-title">Blue Mug Cafe <span class="entry-sub">— Commercial Brand Web Experience
+                        (Kolkata)</span></span>
+                <span class="entry-date">Oct 2026 – Nov 2026 (Completed)</span>
             </div>
             <div class="entry-meta">
                 <span class="entry-tech">React 19, Vite 6, Tailwind CSS, Framer Motion, Express.js</span>
-                <span class="entry-links"><a href="https://blue-mug-cafe.vercel.app">Live</a> | <a href="https://github.com/aniketpal15/Blue-Mug-Cafe">GitHub</a></span>
+                <span class="entry-links"><a href="https://blue-mug-cafe.vercel.app">Live</a> | <a
+                        href="https://github.com/aniketpal15/Blue-Mug-Cafe">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Built a responsive single-page site featuring an animated SVG ceramic-mug preloader, 3D parallax hero, ambience gallery, Google reviews, and delivery integrations; hit 95+ Lighthouse scores via code-splitting and lazy loading.</li>
+                <li>Built a responsive single-page site featuring an animated SVG ceramic-mug preloader, 3D parallax
+                    hero, ambience gallery, Google reviews, and delivery integrations; hit 95+ Lighthouse scores via
+                    code-splitting and lazy loading.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">AgyFlow <span class="entry-sub">&mdash; Multi-Account Token Fleet Daemon &amp; Switcher</span></span>
-                <span class="entry-date">Completed</span>
+                <span class="entry-title">AgyFlow <span class="entry-sub">— Multi-Account Token Fleet Daemon &
+                        Switcher</span></span>
+                <span class="entry-date">Nov 2026 – Dec 2026 (Completed)</span>
             </div>
             <div class="entry-meta">
                 <span class="entry-tech">Electron 34, React 18, Vite 6, Tailwind CSS, C#, PowerShell</span>
                 <span class="entry-links"><a href="https://github.com/aniketpal15/AgyFlow">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Created a Windows desktop utility querying Language Server RPC / OAuth APIs for live per-account model quotas, 7-day rolling reset tracking, and 1-click Windows Credential Manager IDE account switching with 4 themes.</li>
+                <li>Created a Windows desktop utility querying Language Server RPC / OAuth APIs for live per-account
+                    model quotas, 7-day rolling reset tracking, and 1-click Windows Credential Manager IDE account
+                    switching with 4 themes.</li>
             </ul>
         </div>
     </section>
@@ -475,22 +563,26 @@
             <div>
                 <h2 class="section-heading">Certifications</h2>
                 <ul class="cv-list">
-                    <li><strong>2x NPTEL Certified</strong> &mdash; Programming in C &amp; Java (IIT-backed)</li>
-                    <li><strong>Google Cloud Skills Boost</strong> &mdash; Arcade Cloud Badges</li>
-                    <li><strong>MERN Stack &amp; SQL Certified</strong> &mdash; Apna College</li>
-                    <li><strong>Apna College AI/ML Prime</strong> &mdash; In Progress</li>
+                    <li><strong>2x NPTEL Certified</strong> — Programming in C & Java (IIT-backed)</li>
+                    <li><strong>Google Cloud Skills Boost</strong> — Arcade Cloud Badges</li>
+                    <li><strong>MERN Stack & SQL Certified</strong> — Apna College</li>
+                    <li><strong>Apna College AI/ML Prime</strong> — In Progress (Started Dec 2026)</li>
                 </ul>
             </div>
             <div>
-                <h2 class="section-heading">Achievements &amp; Open Source</h2>
+                <h2 class="section-heading">Achievements & Open Source</h2>
                 <ul class="cv-list">
-                    <li><strong>LeetCode:</strong> <strong>134+ solved</strong> (44 Easy, 60 Medium, 30 Hard) &mdash; <code>@Aniketfast</code></li>
+                    <li><strong>LeetCode:</strong> <strong>134+ solved</strong> (44 Easy, 60 Medium, 30 Hard) —
+                        <code>@Aniketfast</code></li>
                     <li><strong>GitHub:</strong> 27 public repos, 100+ day coding streak, 4 starred repos</li>
-                    <li><strong><a href="https://github.com/aniketpal15/Antigravity-skills">Antigravity Skills Vault</a>:</strong> Open-source library of 4,761+ AI agent skills across 18 engineering domains</li>
+                    <li><strong><a href="https://github.com/aniketpal15/Antigravity-skills">Antigravity Skills
+                                Vault</a>:</strong> Open-source library of 4,761+ AI agent skills across 18 engineering
+                        domains</li>
                 </ul>
             </div>
         </div>
     </section>
 
 </body>
+
 </html>
