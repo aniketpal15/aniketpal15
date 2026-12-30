@@ -1,37 +1,29 @@
-<table width="100%" border="0">
-  <tr>
-    <td width="76%" valign="middle">
-      <h1>
-        Hi there, I'm Aniket Pal
-        <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" alt="Wave" />
-      </h1>
-      <p>
-        <a href="https://aniket-portfolio-beryl.vercel.app/">
-          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=600&duration=1500&color=22D3EE&center=false&vCenter=true&width=540&lines=Full-Stack+Developer;AI+%2F+ML+%26+XAI+Builder;Software+Engineer+(SDE);3D+Web+%26+DSA+Problem+Solver" alt="Typing SVG" />
-        </a>
-      </p>
-      <p>
-        <em>B.Tech Computer Science &amp; Engineering (Networks) student at <b>UEM Kolkata (Expected 2029)</b> building multi-tenant SaaS platforms, explainable AI/ML engines, desktop developer tools, and GPU-accelerated 3D web experiences. Open to SWE, Full-Stack &amp; AI/ML internships.</em>
-      </p>
-      <p>
-        <a href="https://htmlpreview.github.io/?https://github.com/aniketpal15/aniketpal15/blob/main/Aniket_Pal_CV.html" target="_blank">
-          <img src="https://img.shields.io/badge/View_Resume-22D3EE?style=for-the-badge&logo=readthedocs&logoColor=0F172A" alt="View Resume" />
-        </a>
-        <a href="https://aniket-portfolio-beryl.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/3D_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-        </a>
-        <a href="https://www.linkedin.com/in/aniket-pal-407639378/" target="_blank">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="https://leetcode.com/u/Aniketfast/" target="_blank">
-          <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
+<h1>
+  Hi there, I'm Aniket Pal
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" alt="Wave" />
+</h1>
+<p>
+  <a href="https://aniket-portfolio-beryl.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=600&duration=1500&color=22D3EE&center=false&vCenter=true&width=540&lines=Full-Stack+Developer;AI+%2F+ML+%26+XAI+Builder;Software+Engineer+(SDE);3D+Web+%26+DSA+Problem+Solver" alt="Typing SVG" />
+  </a>
+</p>
+<p>
+  <em>B.Tech Computer Science &amp; Engineering (Networks) student at <b>UEM Kolkata (Expected 2029)</b> building multi-tenant SaaS platforms, explainable AI/ML engines, desktop developer tools, and GPU-accelerated 3D web experiences. Open to SWE, Full-Stack &amp; AI/ML internships.</em>
+</p>
+<p>
+  <a href="https://htmlpreview.github.io/?https://github.com/aniketpal15/aniketpal15/blob/main/Aniket_Pal_CV.html" target="_blank">
+    <img src="https://img.shields.io/badge/View_Resume-22D3EE?style=for-the-badge&logo=readthedocs&logoColor=0F172A" alt="View Resume" />
+  </a>
+  <a href="https://aniket-portfolio-beryl.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/3D_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/aniket-pal-407639378/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Aniketfast/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
+  </a>
+</p>
 
 ### 👨‍💻 Professional Profile
 - <img src="https://img.shields.io/badge/Full--Stack_SaaS-22D3EE?style=flat-square&logo=nextdotjs&logoColor=0F172A" alt="Full-Stack SaaS" /> Shipped **UBOTRAX** (multi-tenant UBO compliance engine with Next.js, FastAPI, PostgreSQL, Neo4j, OCR & Docker) and **NexaShop** (MERN e-commerce with JWT RBAC & Three.js).
