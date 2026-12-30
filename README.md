@@ -132,10 +132,7 @@
 
 <h3 align="center">💻 Languages &amp; Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,js,ts,html,css,sass,php,nextjs,react,vite,tailwind,threejs" alt="Languages, Frontend and 3D Icons" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,electron,postgres,mongodb,mysql,supabase,sklearn,blender,docker,git,github,vscode,vercel,cloudflare,postman,powershell" alt="Backend, Database, ML and DevOps Icons" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,js,ts,html,css,sass,php,nextjs,react,vite,tailwind,threejs,nodejs,express,fastapi,electron,postgres,mongodb,mysql,supabase,sklearn,blender,docker,git,github,vscode,vercel,cloudflare,postman,powershell&perline=15" alt="Languages, Frontend, Backend, Database, ML and DevOps Icons" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
