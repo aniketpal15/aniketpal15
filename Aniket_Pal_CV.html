@@ -3,340 +3,461 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aniket Pal - Software Developer Resume</title>
+    <title>Aniket Pal — Full-Stack Developer | AI/ML Builder | SDE Resume</title>
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 10.5pt;
-            line-height: 1.5;
-            color: #111;
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 30px 40px;
-            background: #fff;
+        @page {
+            size: A4;
+            margin: 6.5mm 9mm;
         }
 
-        /* ── NAME ── */
-        h1.cv-name {
-            font-size: 20pt;
-            font-weight: 700;
-            text-align: center;
-            text-transform: uppercase;
-            letter-spacing: 2px;
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+            font-size: 7.95pt;
+            line-height: 1.24;
+            color: #111827;
+            max-width: 794px;
+            margin: 0 auto;
+            padding: 12px 20px;
+            background: #ffffff;
+        }
+
+        a {
             color: #0d2d6e;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ── HEADER ── */
+        .cv-header {
+            text-align: center;
+            border-bottom: 2px solid #0d2d6e;
+            padding-bottom: 6px;
             margin-bottom: 6px;
         }
 
-        /* ── CONTACT ROW ── */
-        .contact {
-            text-align: center;
-            font-size: 9pt;
-            color: #333;
-            line-height: 1.9;
+        h1.cv-name {
+            font-size: 17.5pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            color: #0d2d6e;
+            line-height: 1.08;
         }
-        .contact a { color: #333; text-decoration: none; }
-        .contact a:hover { text-decoration: underline; }
-        .contact .divider { color: #aaa; margin: 0 4px; }
 
-        /* ── SECTION ── */
-        .section { margin-top: 13px; }
+        .cv-role {
+            font-size: 8.8pt;
+            font-weight: 600;
+            color: #334155;
+            margin-top: 2px;
+        }
+
+        .contact {
+            font-size: 7.7pt;
+            color: #374151;
+            margin-top: 3px;
+            line-height: 1.38;
+        }
+
+        .contact a {
+            color: #0d2d6e;
+            font-weight: 500;
+        }
+
+        .divider {
+            color: #9ca3af;
+            margin: 0 4px;
+        }
+
+        /* ── SECTIONS ── */
+        .section {
+            margin-top: 6px;
+        }
 
         h2.section-heading {
-            font-size: 10pt;
+            font-size: 8.3pt;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 0.9px;
             color: #0d2d6e;
-            border-bottom: 1.5px solid #0d2d6e;
-            padding-bottom: 2px;
-            margin-bottom: 7px;
+            border-bottom: 1.1px solid #0d2d6e;
+            padding-bottom: 1px;
+            margin-bottom: 3px;
         }
 
-        /* ── ENTRY ── */
-        .entry { margin-bottom: 9px; }
+        p.cv-summary {
+            font-size: 7.9pt;
+            color: #1f2937;
+            line-height: 1.28;
+        }
+
+        /* ── ENTRIES ── */
+        .entry {
+            margin-bottom: 3.8px;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
 
         .entry-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
+            gap: 8px;
         }
+
         .entry-title {
             font-weight: 700;
-            font-size: 10.5pt;
-            color: #111;
+            font-size: 8.15pt;
+            color: #0f172a;
         }
+
+        .entry-sub {
+            font-weight: 400;
+            color: #374151;
+            font-size: 7.65pt;
+        }
+
         .entry-date {
-            font-size: 9pt;
-            color: #444;
+            font-size: 7.5pt;
+            font-weight: 600;
+            color: #475569;
             white-space: nowrap;
+        }
+
+        .entry-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-size: 7.45pt;
+            color: #475569;
+            margin-top: 0.5px;
+        }
+
+        .entry-tech {
+            font-style: italic;
+            color: #334155;
+        }
+
+        .entry-links {
+            white-space: nowrap;
+            font-weight: 600;
             margin-left: 8px;
         }
-        .entry-org {
-            font-size: 9pt;
-            color: #444;
-            margin-top: 1px;
-            font-style: italic;
-        }
-        .entry-tech {
-            font-size: 9pt;
-            color: #444;
-            margin-top: 1px;
-        }
-        .entry-tech a { color: #0d2d6e; text-decoration: none; }
-        .entry-tech a:hover { text-decoration: underline; }
 
         ul.cv-list {
-            margin-top: 4px;
-            padding-left: 17px;
+            margin-top: 1px;
+            padding-left: 13px;
         }
+
         ul.cv-list li {
-            font-size: 10pt;
-            color: #111;
-            margin-bottom: 2px;
+            font-size: 7.8pt;
+            color: #1f2937;
+            margin-bottom: 1px;
+            line-height: 1.24;
         }
 
         /* ── SKILLS ── */
-        .skills-block {
-            font-size: 10pt;
-            line-height: 1.75;
-            color: #111;
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 128px 1fr;
+            row-gap: 1.5px;
+            column-gap: 6px;
+            font-size: 7.75pt;
+            line-height: 1.24;
         }
-        .skills-block strong { color: #111; }
 
-        /* ── SUMMARY ── */
-        p.cv-summary {
-            font-size: 10pt;
-            color: #111;
-            line-height: 1.55;
+        .skill-label {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .skill-val {
+            color: #1f2937;
+        }
+
+        /* ── BOTTOM TWO-COLUMN ── */
+        .bottom-cols {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
         }
 
         /* ── PRINT ── */
         @media print {
-            body { padding: 14px 20px; }
-            a { color: #000 !important; text-decoration: none !important; }
-            h1.cv-name, h2.section-heading { color: #000 !important; }
-            h2.section-heading { border-bottom-color: #000 !important; }
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .cv-header {
+                border-bottom-color: #000000;
+            }
+
+            h1.cv-name,
+            h2.section-heading {
+                color: #000000;
+            }
+
+            h2.section-heading {
+                border-bottom-color: #000000;
+            }
+
+            a {
+                color: #0d2d6e;
+                text-decoration: none;
+            }
+
+            .entry {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
         }
     </style>
 </head>
 <body>
 
     <!-- HEADER -->
-    <h1 class="cv-name">Aniket Pal</h1>
-    <div class="contact">
-        +91-9830813359
-        <span class="divider">|</span>
-        <a href="mailto:aniketpal863@gmail.com">aniketpal863@gmail.com</a>
-        <span class="divider">|</span>
-        Kolkata, India
-        <br>
-        <a href="https://linkedin.com/in/aniket-pal-407639378">linkedin.com/in/aniket-pal-407639378</a>
-        <span class="divider">|</span>
-        <a href="https://github.com/aniketpal15">github.com/aniketpal15</a>
-        <span class="divider">|</span>
-        <a href="https://vercel.com/official-main">vercel.com/official-main</a>
-        <span class="divider">|</span>
-        <a href="https://aniketpal15.github.io">Portfolio</a>
-    </div>
+    <header class="cv-header">
+        <h1 class="cv-name">Aniket Pal</h1>
+        <div class="cv-role">Full-Stack Developer &bull; AI/ML Builder &bull; Software Engineer (SDE)</div>
+        <div class="contact">
+            Kolkata, India
+            <span class="divider">|</span>
+            <a href="tel:+919830813359">+91 9830813359</a>
+            <span class="divider">|</span>
+            <a href="mailto:aniketpal863@gmail.com">aniketpal863@gmail.com</a>
+            <br>
+            <a href="https://aniket-portfolio-beryl.vercel.app/">aniket-portfolio-beryl.vercel.app</a>
+            <span class="divider">|</span>
+            <a href="https://www.linkedin.com/in/aniket-pal-407639378/">linkedin.com/in/aniket-pal-407639378</a>
+            <span class="divider">|</span>
+            <a href="https://github.com/aniketpal15">github.com/aniketpal15</a>
+            <span class="divider">|</span>
+            <a href="https://leetcode.com/u/Aniketfast/">leetcode.com/u/Aniketfast</a>
+        </div>
+    </header>
 
     <!-- SUMMARY -->
-    <div class="section">
+    <section class="section">
         <h2 class="section-heading">Summary</h2>
         <p class="cv-summary">
-            Fresher and 2nd-year B.Tech Computer Science student seeking internship or entry-level software developer roles. Hands-on experience building and deploying full-stack web applications using HTML, CSS, JavaScript, Node.js, and React.js. Solved 300+ algorithmic problems. Maintained a 100+ day GitHub commit streak. Skilled in web development, machine learning, graphic design, video editing, and photography.
+            B.Tech CSE (Networks) undergraduate at UEM Kolkata (CGPA 8.28/10.0) seeking SWE, Full-Stack, or AI/ML internship roles. Proven track record shipping multi-tenant compliance SaaS (<strong>UBOTRAX</strong>), explainable oncology ML systems (<strong>XGBoost + SHAP</strong>), MERN e-commerce platforms, desktop tooling, and GPU-accelerated 3D web apps using Next.js 15, React 19, TypeScript, Python, and Java. Solved <strong>134+ LeetCode problems</strong>.
         </p>
-    </div>
+    </section>
 
     <!-- EDUCATION -->
-    <div class="section">
+    <section class="section">
         <h2 class="section-heading">Education</h2>
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Bachelor of Technology &ndash; Computer Science and Engineering</span>
-                <span class="entry-date">Aug 2023 &ndash; May 2027 (Expected)</span>
+                <span class="entry-title">Bachelor of Technology in Computer Science &amp; Engineering (Networks)</span>
+                <span class="entry-date">Expected 2029</span>
             </div>
-            <div class="entry-org">Institute of Engineering and Management (IEM) | University of Engineering and Management (UEM), Kolkata, India</div>
+            <div class="entry-meta">
+                <span class="entry-tech">University of Engineering and Management (UEM), Kolkata, India</span>
+                <span><strong>CGPA: 8.28 / 10.0</strong> (Sem 1: 8.61 &bull; Sem 2: 7.95)</span>
+            </div>
             <ul class="cv-list">
-                <li>Relevant Coursework: Data Structures and Algorithms, Web Development, Artificial Intelligence, Database Management Systems, Computer Networks, Object-Oriented Programming with Java</li>
+                <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, OOP (Java), DBMS &amp; SQL, Computer Networks, Artificial Intelligence, Web Development</li>
             </ul>
         </div>
-    </div>
+    </section>
 
     <!-- TECHNICAL SKILLS -->
-    <div class="section">
+    <section class="section">
         <h2 class="section-heading">Technical Skills</h2>
-        <div class="skills-block">
-            <strong>Programming Languages:</strong> Java, Python, C, JavaScript (ES6+), HTML5, CSS3, SQL<br>
-            <strong>Frameworks and Libraries:</strong> React.js, Node.js, Express.js, Vite<br>
-            <strong>Databases:</strong> MongoDB, MySQL<br>
-            <strong>Developer Tools:</strong> Git, GitHub, VS Code, Vercel, Blender (3D Modelling)<br>
-            <strong>Creative Skills:</strong> Graphic Design (Adobe Photoshop, Canva), Video Editing, Photography<br>
-            <strong>Core Concepts:</strong> Data Structures and Algorithms, REST API Design, Object-Oriented Programming, Machine Learning, Responsive Web Design
+        <div class="skills-grid">
+            <span class="skill-label">Languages:</span>
+            <span class="skill-val">Java, Python, TypeScript, JavaScript (ES6+), C, C++, C#, SQL, PHP, HTML5, CSS3/SCSS, GLSL</span>
+
+            <span class="skill-label">Frontend, 3D &amp; Motion:</span>
+            <span class="skill-val">Next.js 15 (App Router), React 19, Vite, Tailwind CSS, Three.js, React Three Fiber, GSAP, Framer Motion, Lenis, Electron</span>
+
+            <span class="skill-label">Backend, APIs &amp; DB:</span>
+            <span class="skill-val">Node.js, Express.js, FastAPI, REST APIs, JWT/RBAC/MFA, Zod, Nodemailer, PostgreSQL, MongoDB Atlas, Mongoose, Neo4j, MySQL, Supabase</span>
+
+            <span class="skill-label">AI / ML &amp; Data:</span>
+            <span class="skill-val">XGBoost, SHAP (XAI), Scikit-Learn (SelectKBest), NumPy, Pandas, Streamlit, Jupyter, NLP/TF-IDF, OCR Pipelines</span>
+
+            <span class="skill-label">Cloud, Tools &amp; Core CS:</span>
+            <span class="skill-val">Docker Compose, Git, GitHub, Vercel, Cloudflare Pages, Postman, Blender, PowerShell, VS Code, DSA, OOP, System Design</span>
         </div>
-    </div>
+    </section>
 
-    <!-- EXPERIENCE -->
-    <div class="section">
-        <h2 class="section-heading">Experience</h2>
+    <!-- EXPERIENCE & LEADERSHIP -->
+    <section class="section">
+        <h2 class="section-heading">Experience &amp; Leadership</h2>
 
-        <!-- Real Experience 1 -->
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">UI Designer</span>
+                <span class="entry-title">Software Development Intern <span class="entry-sub">&mdash; UBO B2B Compliance SaaS MVP</span></span>
+                <span class="entry-date">2026</span>
+            </div>
+            <ul class="cv-list">
+                <li>Architected a multi-tenant SQL &amp; PostgreSQL beneficial-ownership registry integrating GLEIF, SEC EDGAR, and OFAC sanctions datasets.</li>
+                <li>Deployed full-stack compliance workflows with strict tenant isolation across Supabase, Vercel, and Render.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Java Programming Intern <span class="entry-sub">&mdash; CodeAlpha (Remote) &bull; Certificate + Letter of Recommendation (LOR)</span></span>
+                <span class="entry-date">Sep &ndash; Oct 2026</span>
+            </div>
+            <ul class="cv-list">
+                <li>Delivered 3 dual-interface (Swing GUI + CLI) Java OOP applications: <a href="https://github.com/aniketpal15/CodeAlpha_AIChatbot">AI Chatbot</a> (TF-IDF NLP &amp; intent classification), <a href="https://github.com/aniketpal15/CodeAlpha_StockTradingPlatform">Stock Trading Platform</a> (real-time P&amp;L simulation &amp; CSV/binary persistence), and <a href="https://github.com/aniketpal15/CodeAlpha_StudentGradeTracker">Student Grade Tracker</a>.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Hackathon Team Lead &amp; Event Organizer <span class="entry-sub">&mdash; UEM Kolkata</span></span>
                 <span class="entry-date">2025 &ndash; 2026</span>
             </div>
-            <div class="entry-org">IEM/UEM Tech Club &nbsp;&mdash;&nbsp; Institute of Engineering and Management, Kolkata</div>
             <ul class="cv-list">
-                <li>Designed user interfaces, posters, banners, and digital content for club events and technical workshops using Canva and Adobe Photoshop.</li>
-                <li>Developed a consistent visual identity across social media platforms and event collaterals in collaboration with the core committee.</li>
-                <li>Applied graphic design and video editing skills to promote club activities, boosting event engagement and attendance.</li>
+                <li>Led cross-functional MVP builds across DriveBlaze, Orion Web Dev Challenge, and Pivot Point; coordinated logistics and judging workflows for campus tech events and URECON Annual Technical Fest.</li>
             </ul>
         </div>
 
-        <!-- Real Experience 2 -->
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Volunteer</span>
+                <span class="entry-title">UI Designer <span class="entry-sub">&mdash; IEM/UEM Tech Club, Kolkata</span></span>
                 <span class="entry-date">2025 &ndash; 2026</span>
             </div>
-            <div class="entry-org">URECON &ndash; Annual Technical Fest &nbsp;&mdash;&nbsp; Institute of Engineering and Management, Kolkata</div>
             <ul class="cv-list">
-                <li>Assisted in event coordination, participant registration, and on-ground logistics for a college-level technical festival.</li>
-                <li>Coordinated between multiple committees for real-time scheduling and problem resolution during the fest.</li>
-                <li>Demonstrated strong teamwork, communication, and leadership under fast-paced event conditions.</li>
+                <li>Designed UI assets, posters, and consistent visual branding across workshops and social campaigns using Photoshop and Canva.</li>
             </ul>
         </div>
+    </section>
 
-        <!-- Academic Project 1 -->
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Photography Portfolio Website &ndash; Full-Stack Developer (Academic Project)</span>
-                <span class="entry-date">Mar 2026 &ndash; Jul 2026</span>
-            </div>
-            <div class="entry-tech">HTML, CSS, JavaScript, Node.js, Express.js &nbsp;&nbsp;
-                <a href="https://photography-portfolio-8loo.vercel.app">Live Demo</a> &nbsp;|&nbsp;
-                <a href="https://github.com/aniketpal15/Photography-portfolio">GitHub</a>
-            </div>
-            <ul class="cv-list">
-                <li>Built a full-stack photography portfolio with a responsive gallery, contact form, and server-side API endpoints using Node.js and Express.js.</li>
-                <li>Implemented lazy loading and image compression, reducing page load time by 35%.</li>
-                <li>Deployed on Vercel via GitHub CI/CD. Repository earned 1 GitHub star from the community.</li>
-            </ul>
-        </div>
-
-        <!-- Academic Project 2 -->
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Airbnb Clone &ndash; Frontend Developer (Academic Project)</span>
-                <span class="entry-date">Aug 2026 &ndash; Present</span>
-            </div>
-            <div class="entry-tech">HTML, CSS, JavaScript &nbsp;&nbsp;
-                <a href="https://airbnb-nu-two.vercel.app">Live Demo</a> &nbsp;|&nbsp;
-                <a href="https://github.com/aniketpal15/Airbnb">GitHub</a>
-            </div>
-            <ul class="cv-list">
-                <li>Developed a pixel-accurate Airbnb clone with full-screen hero, listing cards, search filters, and mobile-responsive CSS grid layout.</li>
-                <li>Reduced CSS style duplication by 40% using a component-based stylesheet architecture.</li>
-                <li>Set up automated CI/CD deployment pipeline from GitHub to Vercel.</li>
-            </ul>
-        </div>
-
-        <!-- Academic Project 3 -->
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Restaurant Website &ndash; Full-Stack Developer (Academic Project)</span>
-                <span class="entry-date">Mar 2026 &ndash; Jun 2026</span>
-            </div>
-            <div class="entry-tech">HTML, CSS, JavaScript, Node.js, Express.js &nbsp;&nbsp;
-                <a href="https://github.com/aniketpal15/Restaurant-Website">GitHub</a>
-            </div>
-            <ul class="cv-list">
-                <li>Created a restaurant web app featuring an interactive digital menu, table booking system, and image gallery.</li>
-                <li>Improved mobile responsiveness scores by 25%; backend handled 50+ concurrent booking requests using Express.js.</li>
-            </ul>
-        </div>
-
-        <!-- Academic Project 4 -->
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">Real-Time Currency Converter &ndash; Frontend Developer (Academic Project)</span>
-                <span class="entry-date">Jul 2026</span>
-            </div>
-            <div class="entry-tech">HTML, CSS, JavaScript, Fetch API &nbsp;&nbsp;
-                <a href="https://currency-converter-nu-flax.vercel.app">Live Demo</a> &nbsp;|&nbsp;
-                <a href="https://github.com/aniketpal15/Currency-Converter">GitHub</a>
-            </div>
-            <ul class="cv-list">
-                <li>Built a real-time currency converter consuming live REST APIs, supporting 150+ currency pairs with instant validated output.</li>
-                <li>Added error handling for network failures and an accessible UI with dropdown selection and keyboard navigation.</li>
-            </ul>
-        </div>
-
-        <!-- Academic Project 5 -->
-        <div class="entry">
-            <div class="entry-header">
-                <span class="entry-title">User Data Management System &ndash; Backend Developer (Academic Project)</span>
-                <span class="entry-date">Jul 2026</span>
-            </div>
-            <div class="entry-tech">HTML, CSS, JavaScript, SQL &nbsp;&nbsp;
-                <a href="https://user-data-black.vercel.app">Live Demo</a> &nbsp;|&nbsp;
-                <a href="https://github.com/aniketpal15/UserData-SQL-learning-">GitHub</a>
-            </div>
-            <ul class="cv-list">
-                <li>Built a CRUD user data management app with SQL-backed persistent storage, search, and filtering.</li>
-                <li>Applied database indexing techniques to improve data retrieval speed by 40%.</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- CERTIFICATIONS -->
-    <div class="section">
-        <h2 class="section-heading">Certifications</h2>
+    <!-- SELECTED FLAGSHIP PROJECTS -->
+    <section class="section">
+        <h2 class="section-heading">Selected Flagship Projects</h2>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Getting Started with AI on Jetson Nano</span>
-                <span class="entry-date">NVIDIA</span>
+                <span class="entry-title">UBOTRAX (UBO) <span class="entry-sub">&mdash; Multi-Tenant Beneficial Ownership &amp; Compliance Engine</span></span>
+                <span class="entry-date">Dec 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">Next.js, TypeScript, Tailwind CSS, FastAPI, Python, PostgreSQL, Neo4j, OCR, Docker Compose</span>
+                <span class="entry-links"><a href="https://www.ubotrax.cv/">Live</a> | <a href="https://github.com/aniketpal15/UBO">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Deployed machine learning models on NVIDIA Jetson Nano edge devices. Achieved 100% completion across all practical modules on deep learning and computer vision.</li>
+                <li>Engineered end-to-end corporate onboarding, multi-layer ownership resolution, risk screening, and due-diligence case management with audit-ready compliance dossiers and RBAC/MFA authentication.</li>
+                <li>Paired PostgreSQL relational records with a Neo4j graph explorer and OCR PDF extraction pipeline orchestrated via Docker Compose.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Data Structures and Algorithms in Java</span>
-                <span class="entry-date">Udemy</span>
+                <span class="entry-title">Oncology AI Engine <span class="entry-sub">&mdash; RNA-Seq Cancer Subtype Predictor</span></span>
+                <span class="entry-date">Nov 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">Python, XGBoost, SHAP, Scikit-Learn (SelectKBest), Pandas, NumPy, Matplotlib, Streamlit</span>
+                <span class="entry-links"><a href="https://oncologyaieng.streamlit.app/">Live</a> | <a href="https://github.com/aniketpal15/RNA-Seq-Cancer-Subtype-Predictor">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Mastered sorting algorithms, dynamic programming, graph traversal, and competitive programming techniques. Reduced time complexity from O(N squared) to O(N log N).</li>
+                <li>Built an explainable ML pipeline combining ANOVA SelectKBest feature selection and XGBoost to classify 5 TCGA cancer subtypes from high-dimensional RNA-Seq gene expression data.</li>
+                <li>Integrated SHAP TreeExplainer beeswarm plots for transparent per-sample biomarker attribution; packaged as a Streamlit web app, Windows <code>.exe</code>, and Android <code>.apk</code>.</li>
             </ul>
         </div>
 
         <div class="entry">
             <div class="entry-header">
-                <span class="entry-title">Software Engineering and Machine Learning Specializations</span>
-                <span class="entry-date">Coursera</span>
+                <span class="entry-title">NexaShop <span class="entry-sub">&mdash; Full-Stack E-Commerce Platform</span></span>
+                <span class="entry-date">Sep 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">React 19, Vite, Node.js, Express.js, MongoDB Atlas, JWT, bcrypt, Three.js, Lenis</span>
+                <span class="entry-links"><a href="https://github.com/aniketpal15/NexaShop">GitHub</a></span>
             </div>
             <ul class="cv-list">
-                <li>Completed specializations covering software engineering best practices, supervised machine learning, and cloud computing fundamentals.</li>
+                <li>Developed a full-stack SPA supporting product discovery, reviews, wishlist, multi-address checkout, order tracking, and dark/light theming with sub-1.5s load times on Vercel.</li>
+                <li>Implemented stateless JWT auth with bcrypt hashing and RBAC-protected admin inventory endpoints alongside interactive Three.js 3D product showcases.</li>
             </ul>
         </div>
-    </div>
 
-    <!-- ACHIEVEMENTS -->
-    <div class="section">
-        <h2 class="section-heading">Achievements and Activities</h2>
-        <ul class="cv-list">
-            <li>Solved <strong>300+ algorithmic problems</strong> on LeetCode and HackerRank using dynamic programming, graph algorithms, binary search, and greedy techniques.</li>
-            <li>Maintained a <strong>100+ day consecutive GitHub commit streak</strong>, demonstrating consistent coding habits and version control discipline.</li>
-            <li>GitHub repositories (LeetCode solutions, DSA-java) received stars from the developer community.</li>
-            <li>Deployed <strong>5 live web applications</strong> on Vercel covering full-stack development, REST APIs, SQL databases, and responsive UI design.</li>
-            <li>Applied graphic design, video editing, and photography skills professionally in a client-facing photography portfolio website.</li>
-        </ul>
-    </div>
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">AP. &mdash; 3D Obsidian Developer Portfolio</span>
+                <span class="entry-date">Dec 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">Next.js 15, React 19, TypeScript, SCSS, Three.js / R3F, GLSL Shaders, GSAP, Framer Motion, Lenis, Zod, Nodemailer</span>
+                <span class="entry-links"><a href="https://aniket-portfolio-beryl.vercel.app">Live</a> | <a href="https://github.com/aniketpal15/Aniket-Portfolio">GitHub</a></span>
+            </div>
+            <ul class="cv-list">
+                <li>Crafted a GPU-accelerated ultra-dark portfolio featuring an interactive dot-matrix canvas, physics-driven 3D lanyard ID card, 32-tool radial dial, and custom scroll choreography.</li>
+                <li>Built a validated <code>/api/contact</code> route handler using Zod schema validation and Nodemailer SMTP delivery deployed on Vercel.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Blue Mug Cafe <span class="entry-sub">&mdash; Commercial Brand Web Experience (Kolkata)</span></span>
+                <span class="entry-date">Oct &ndash; Nov 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">React 19, Vite 6, Tailwind CSS, Framer Motion, Express.js</span>
+                <span class="entry-links"><a href="https://blue-mug-cafe.vercel.app">Live</a> | <a href="https://github.com/aniketpal15/Blue-Mug-Cafe">GitHub</a></span>
+            </div>
+            <ul class="cv-list">
+                <li>Built a responsive single-page site featuring an animated SVG ceramic-mug preloader, 3D parallax hero, ambience gallery, Google reviews, and delivery integrations; hit 95+ Lighthouse scores via code-splitting and lazy loading.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">AgyFlow <span class="entry-sub">&mdash; Multi-Account Token Fleet Daemon &amp; Switcher</span></span>
+                <span class="entry-date">Nov &ndash; Dec 2026</span>
+            </div>
+            <div class="entry-meta">
+                <span class="entry-tech">Electron 34, React 18, Vite 6, Tailwind CSS, C#, PowerShell</span>
+                <span class="entry-links"><a href="https://github.com/aniketpal15/AgyFlow">GitHub</a></span>
+            </div>
+            <ul class="cv-list">
+                <li>Created a Windows desktop utility querying Language Server RPC / OAuth APIs for live per-account model quotas, 7-day rolling reset tracking, and 1-click Windows Credential Manager IDE account switching with 4 themes.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+    <section class="section">
+        <div class="bottom-cols">
+            <div>
+                <h2 class="section-heading">Certifications</h2>
+                <ul class="cv-list">
+                    <li><strong>2x NPTEL Certified</strong> &mdash; Programming in C &amp; Java (IIT-backed)</li>
+                    <li><strong>Google Cloud Skills Boost</strong> &mdash; Arcade Cloud Badges</li>
+                    <li><strong>MERN Stack &amp; SQL Certified</strong> &mdash; Apna College</li>
+                    <li><strong>Apna College AI/ML Prime</strong> &mdash; In Progress</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="section-heading">Achievements &amp; Open Source</h2>
+                <ul class="cv-list">
+                    <li><strong>LeetCode:</strong> <strong>134+ solved</strong> (44 Easy, 60 Medium, 30 Hard) &mdash; <code>@Aniketfast</code></li>
+                    <li><strong>GitHub:</strong> 27 public repos, 100+ day coding streak, 4 starred repos</li>
+                    <li><strong><a href="https://github.com/aniketpal15/Antigravity-skills">Antigravity Skills Vault</a>:</strong> Open-source library of 4,761+ AI agent skills across 18 engineering domains</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
 </body>
 </html>
