@@ -28,11 +28,6 @@
         </a>
       </p>
     </td>
-    <td width="24%" align="center" valign="middle">
-      <a href="https://aniket-portfolio-beryl.vercel.app/">
-        <img src="https://raw.githubusercontent.com/aniketpal15/Aniket-Portfolio/main/public/assets/images/optimized/2.webp" width="185" alt="Aniket Pal Profile Portrait" />
-      </a>
-    </td>
   </tr>
 </table>
 
